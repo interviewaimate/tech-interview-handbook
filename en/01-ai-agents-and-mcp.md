@@ -10,11 +10,17 @@
 
 **Topics:** `interview-tips` · `ai-insights`
 
-**Core Takeaway:** 'Use a next-day recall drill to test AI coding interview readiness: explain
+**Core Takeaway:** Use a next-day recall drill to test AI coding interview readiness: explain invariants, adapt a requirement, and debug without reopening the generated answer.
 
 **Key Checkpoints:**
 - Use AI to generate variants, counterexamples, or review prompts.
-- Track questions you can explain, tests you can write, bugs you can isolate, and
+- Track questions you can explain, tests you can write, bugs you can isolate, and trade-offs you can defend.
+- Set a stop time, batch notifications, and use short sessions for high-effort debugging.
+
+<details><summary><b>Interviewer Probe:</b> Should I stop using AI while preparing?</summary>
+
+No. Use it for breadth and feedback, then reserve regular sessions for independent proof.
+</details>
 
 👉 **[Read Full Deep-Dive, Examples & Follow-Up Guide →](https://interviewaimate.com/en/blog/sustainable-ai-coding-interview-workflow-2026?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 

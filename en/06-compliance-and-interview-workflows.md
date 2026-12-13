@@ -18,6 +18,11 @@
 - AI-only snapshots are not candidate performance evidence.
 - Local verification is separate from production availability.
 
+<details><summary><b>Interviewer Probe:</b> Is this a new desktop version announcement?</summary>
+
+No. It explains repository changes recorded on September 14–22, 2026. Installed-client and production availability must be checked against the current release information.
+</details>
+
 👉 **[Read Full Deep-Dive, Examples & Follow-Up Guide →](https://interviewaimate.com/en/blog/interview-aimate-september-2026-context-update?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
 ---

@@ -17,6 +17,11 @@
 - 每周记录能解释的问题、能写出的测试、能定位的 bug 和能 defend 的取舍。
 - 设定停止时间，批量处理通知，把高强度调试切成短时段。
 
+<details><summary><b>高频追问：</b>准备面试时要完全停用 AI 吗？</summary>
+
+不需要。用它扩展练习和获得反馈，但固定安排独立证明的时间。
+</details>
+
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/sustainable-ai-coding-interview-workflow-2026?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
 ---

@@ -18,6 +18,11 @@
 - 纯 AI 快照不能作为候选人表现证据。
 - 本地验证与生产可用范围分别说明。
 
+<details><summary><b>高频追问：</b>这是新的桌面版本发布公告吗？</summary>
+
+不是。本文解释 2026 年 9 月 14—22 日记录的仓库改动；客户端与生产环境的实际可用范围仍需结合当前版本信息确认。
+</details>
+
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/interview-aimate-september-2026-context-update?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
 ---
