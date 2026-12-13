@@ -432,7 +432,7 @@ Agent 任务跨模型、工具、策略和状态迁移，需要用共同身份�
 - Coding Agent 降低了手速价值，却提高了代码判断价值。
 - 初级候选人要证明自己能读、测、debug 和解释不完美代码。
 - 最好的故事会证明学习速度、ownership，以及对 AI 或文档的安全使用。
-- Interview AiMate 可以帮助初级候选人练追问，而不是继续孤立背答案。
+- 面试AI搭子 可以帮助初级候选人练追问，而不是继续孤立背答案。
 
 <details><summary><b>高频追问：</b>Coding Agent 会让初级工程师面试更难吗？</summary>
 
@@ -453,7 +453,7 @@ Agent 任务跨模型、工具、策略和状态迁移，需要用共同身份�
 - AI 产品让 QA 更难，因为输出可能同时有用、错误、模糊、不安全或不稳定。
 - 强候选人会区分确定性检查、人审质量标准、对抗用例和生产监控。
 - Prompt 或模型升级需要回归纪律，而不是靠感觉。
-- Interview AiMate 是好例子，因为实时面试辅助要求速度、grounding、隐私和恢复能力。
+- 面试AI搭子 是好例子，因为实时面试辅助要求速度、grounding、隐私和恢复能力。
 
 <details><summary><b>高频追问：</b>什么是 AI-native QA？</summary>
 
@@ -474,7 +474,7 @@ AI-native QA 测试的是概率型产品行为，包括答案质量、依据、�
 - AI 能快速产出看起来合理的代码，因此团队更需要能安全判断代码的人。
 - 强 reviewer 先看风险和正确性，再谈风格。
 - 最好的反馈会说清假设、影响和验证方式。
-- Interview AiMate 可以帮你在追问压力下练冷静 critique。
+- 面试AI搭子 可以帮你在追问压力下练冷静 critique。
 
 <details><summary><b>高频追问：</b>Code review 面试要表现得很挑剔吗？</summary>
 
@@ -672,9 +672,9 @@ AI-native QA 测试的是概率型产品行为，包括答案质量、依据、�
 
 ## 34. LLM神经解剖学：AI面试助手如何思考
 
-**标签：** `LLM` · `AI技术` · `面试助手` · `Interview AiMate`
+**标签：** `LLM` · `AI技术` · `面试助手` · `面试AI搭子`
 
-**核心结论：** 深度解析AI面试助手技术原理，了解LLM如何理解问题、生成答案。Interview AiMate技术揭秘。
+**核心结论：** 深度解析AI面试助手技术原理，了解LLM如何理解问题、生成答案。面试AI搭子技术揭秘。
 
 **面试得分要点 / 章节提纲：**
 - LLM的"大脑"结构
@@ -688,7 +688,7 @@ AI-native QA 测试的是概率型产品行为，包括答案质量、依据、�
 
 ## 35. 面试官自白：我为什么拒绝AI辅助候选人
 
-**标签：** `面试官视角` · `AI辅助` · `面试策略` · `Interview AiMate`
+**标签：** `面试官视角` · `AI辅助` · `面试策略` · `面试AI搭子`
 
 **核心结论：** 面试官视角揭示AI辅助候选人的风险与机遇。正确使用AI面试工具的方法与边界。
 
@@ -712,7 +712,7 @@ AI-native QA 测试的是概率型产品行为，包括答案质量、依据、�
 - 你应该提前准备的几类高频追问
 - 更稳的回答结构
 - 更像做过项目的人会主动提什么
-- Interview AiMate 在这里的帮助
+- 面试AI搭子 在这里的帮助
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/rag-system-design-interview-questions?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
@@ -754,7 +754,7 @@ AI-native QA 测试的是概率型产品行为，包括答案质量、依据、�
 
 **标签：** `technical-deep-dive` · `product-updates`
 
-**核心结论：** 很多人能讲召回和重排，却讲不清为什么不同 Query 要走不同链路。本文从 Interview AiMate 的面试场景出发，拆解 Query 理解、实体提取、路由与回退机制。
+**核心结论：** 很多人能讲召回和重排，却讲不清为什么不同 Query 要走不同链路。本文从 面试AI搭子 的面试场景出发，拆解 Query 理解、实体提取、路由与回退机制。
 
 **面试得分要点 / 章节提纲：**
 - 先看主链路：Query 进来之后，我们先判断“走哪条路”
@@ -833,18 +833,18 @@ AI-native QA 测试的是概率型产品行为，包括答案质量、依据、�
 **面试得分要点 / 章节提纲：**
 - AI编程工具已经改变了什么
 - 为什么大厂还在考算法
-- Interview AiMate的主张：0刷题，一样上岗
+- 面试AI搭子的主张：0刷题，一样上岗
 - 如何用AI工具准备面试
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/ai-coding-era-who-still-whiteboards?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
 ---
 
-## 44. Interview Coder alternative 怎么选：以 Interview AiMate 为基线的客观评估法
+## 44. Interview Coder alternative 怎么选：以 面试AI搭子 为基线的客观评估法
 
 **标签：** `ai-insights` · `product-updates`
 
-**核心结论：** 给你一套可重复执行的专业评估法：以 Interview AiMate 功能链路为基线，对比 Interview Coder 的能力定位。
+**核心结论：** 给你一套可重复执行的专业评估法：以 面试AI搭子 功能链路为基线，对比 Interview Coder 的能力定位。
 
 **面试得分要点 / 章节提纲：**
 - 评估前先定一个基线

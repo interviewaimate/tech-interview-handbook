@@ -79,7 +79,7 @@
 - Culture Fit 面试不是性格测试，而是看你在价值观发生冲突时怎么做选择。
 - 强回答会使用冲突、反馈、ownership、模糊和失败相关真实故事。
 - 最好的候选人不会泛泛声称价值观，而会展示压力下可观察的行为。
-- Interview AiMate 可以帮助工程师练习自然表达，并复盘故事是否可信。
+- 面试AI搭子 可以帮助工程师练习自然表达，并复盘故事是否可信。
 
 <details><summary><b>高频追问：</b>工程师 Culture Fit 面试是什么？</summary>
 
@@ -121,7 +121,7 @@
 - 远程 AI-mediated 面试更难，因为语言、信号质量和文化预期都会制造摩擦。
 - 真正关键的是表达可控，而不是英文完美。
 - 强候选人先给结论，再解释证据、风险和验证方式。
-- Interview AiMate 可以通过实时转写、多语言支持和复盘承接这个工作流。
+- 面试AI搭子 可以通过实时转写、多语言支持和复盘承接这个工作流。
 
 <details><summary><b>高频追问：</b>全球面试需要英文完美吗？</summary>
 
@@ -163,7 +163,7 @@
 - 远程团队会额外看什么
 - 准备方式应该怎么变
 - 最常见的几个错误
-- Interview AiMate 在这里能帮什么
+- 面试AI搭子 在这里能帮什么
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/global-remote-software-engineer-interview-guide?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
@@ -221,7 +221,7 @@
 
 **标签：** `行为面试` · `STAR法则` · `面试技巧` · `软技能`
 
-**核心结论：** 深入掌握STAR法则的高级应用技巧，包括故事库构建、多维度展示、应对追问策略，配合Interview AiMate实时辅助，让行为面试成为你的加分项。
+**核心结论：** 深入掌握STAR法则的高级应用技巧，包括故事库构建、多维度展示、应对追问策略，配合面试AI搭子实时辅助，让行为面试成为你的加分项。
 
 **面试得分要点 / 章节提纲：**
 - 为什么STAR法则需要进阶？
@@ -237,12 +237,12 @@
 
 **标签：** `interview-tips` · `remote-interview`
 
-**核心结论：** 一份详尽的视频面试准备指南，涵盖设备调试、环境布置、10个致命错误、心理学技巧，以及如何利用 Interview AiMate 进行隐身辅助。帮助你在 Zoom、Teams 等平台脱颖而出。
+**核心结论：** 一份详尽的视频面试准备指南，涵盖设备调试、环境布置、10个致命错误、心理学技巧，以及如何利用 面试AI搭子 进行隐身辅助。帮助你在 Zoom、Teams 等平台脱颖而出。
 
 **面试得分要点 / 章节提纲：**
 - 视频面试前准备清单
 - 视频面试中的 10 个致命错误
-- 如何利用 Interview AiMate 在视频面试中隐身辅助
+- 如何利用 面试AI搭子 在视频面试中隐身辅助
 - 视频面试后的跟进技巧
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/video-interview-survival-guide?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**

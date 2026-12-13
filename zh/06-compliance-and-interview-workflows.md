@@ -1,4 +1,4 @@
-# AI 招聘合规、屏幕共享边界与实战工作流（共 29 篇核心速查卡）
+# AI 招聘合规、屏幕共享边界与实战工作流（共 22 篇核心速查卡）
 
 > 候选人知情权清单、全球 AI 招聘合规条款、双机位与屏幕共享边界自测及面后复盘闭环。
 
@@ -10,7 +10,7 @@
 
 **标签：** `product-updates` · `ai-insights`
 
-**核心结论：** 了解 Interview AiMate 9 月更新的具体变化：资料选择更清楚，语音纠正继续保留，资料生成支持有界兜底，复盘只依赖真实问答，并说明这些设计的取舍。
+**核心结论：** 了解 面试AI搭子 9 月更新的具体变化：资料选择更清楚，语音纠正继续保留，资料生成支持有界兜底，复盘只依赖真实问答，并说明这些设计的取舍。
 
 **面试得分要点 / 章节提纲：**
 - 资料预览和加入本场分别承担明确动作。
@@ -111,27 +111,11 @@
 
 ---
 
-## 6. AI应用在哪？面试领域已爆发！
-
-**标签：** `AI应用` · `面试工具` · `市场爆发` · `Interview AiMate`
-
-**核心结论：** 回应AI应用在哪的疑问，面试AI工具市场已爆发式增长。Interview AiMate、Final Round AI等工具正在重塑面试体验。
-
-**面试得分要点 / 章节提纲：**
-- 面试AI市场：从0到1的爆发
-- 为什么面试是AI的最佳落地场景？
-- Interview AiMate：面试AI的标杆产品
-- 从工具到生态：面试AI的演进
-
-👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/ai-apps-boom-in-interview-domain?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
-
----
-
-## 7. 为什么选择 Interview AiMate，而不是 Interview Coder 或其他 AI 面试工具
+## 6. 为什么选择 面试AI搭子，而不是 Interview Coder 或其他 AI 面试工具
 
 **标签：** `ai-insights` · `interview-tips`
 
-**核心结论：** 一篇面向 2026 年求职者的务实选购指南。帮助你从上下文管理、整条工作流完整度和单位价值出发，比较 Interview AiMate、Interview Coder、UltraCode、Final Round AI、AIApply、interviewing.io、Formation 与 LockedIn AI。
+**核心结论：** 一篇面向 2026 年求职者的务实选购指南。帮助你从上下文管理、整条工作流完整度和单位价值出发，比较 面试AI搭子、Interview Coder、UltraCode、Final Round AI、AIApply、interviewing.io、Formation 与 LockedIn AI。
 
 **面试得分要点 / 章节提纲：**
 - Quick Take
@@ -143,23 +127,23 @@
 
 ---
 
-## 8. Interview AiMate vs 中文 AI 面试工具：面试娃、面试狗、面试大师这一类产品怎么选
+## 7. 面试AI搭子 vs 中文 AI 面试工具：面试娃、面试狗、面试大师这一类产品怎么选
 
 **标签：** `ai-insights` · `interview-tips`
 
-**核心结论：** 面向 2026 年中文求职用户的实战对比指南。帮助你从上下文连续性、工作流完整度、知识库、复盘和整体性价比出发，判断 Interview AiMate 和面试娃、面试狗、面试大师这一类中文 AI 面试工具的差别。
+**核心结论：** 面向 2026 年中文求职用户的实战对比指南。帮助你从上下文连续性、工作流完整度、知识库、复盘和整体性价比出发，判断 面试AI搭子 和面试娃、面试狗、面试大师这一类中文 AI 面试工具的差别。
 
 **面试得分要点 / 章节提纲：**
 - Quick Take
 - 中文市场这类工具通常在优化什么
 - 为什么多终端和手机看答案很伤
-- Interview AiMate 真正拉开差距的地方
+- 面试AI搭子 真正拉开差距的地方
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/interview-aimate-vs-chinese-ai-interview-tools-guide?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
 ---
 
-## 9. RAG 面试怎么讲 Embedding 选型：BGE、GTE 和 Rerank 怎么配
+## 8. RAG 面试怎么讲 Embedding 选型：BGE、GTE 和 Rerank 怎么配
 
 **标签：** `technical-deep-dive` · `product-updates`
 
@@ -180,123 +164,27 @@
 
 ---
 
-## 10. 反向面试：如何向面试官提问，展现你的专业度和洞察力
-
-**标签：** `面试技巧` · `反向面试` · `职业发展` · `求职准备`
-
-**核心结论：** 面试不仅是被评估，也是你评估公司的机会。本文教你如何通过有深度的问题，展现专业度、了解公司真实情况，并做出明智的职业决策。
-
-**面试得分要点 / 章节提纲：**
-- 一、为什么反向面试很重要？
-- 二、问题分类与示例
-- 三、根据面试官角色调整问题
-- 四、高价值问题示例
-
-👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/reverse-interview-asking-questions?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
-
----
-
-## 11. 面试复盘：把每次失败变成下一次成功的基石
-
-**标签：** `面试技巧` · `面试复盘` · `自我提升` · `求职准备`
-
-**核心结论：** 面试失败不可怕，可怕的是不知道为什么失败。本文教你如何系统化地复盘每次面试，从失败中学习，持续提升面试表现。
-
-**面试得分要点 / 章节提纲：**
-- 一、为什么复盘如此重要？
-- 二、复盘的时机
-- 三、复盘的内容框架
-- 四、复盘记录模板
-
-👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/interview-retrospective-guide?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
-
----
-
-## 12. 面试心理调节：如何在压力下保持冷静和自信
-
-**标签：** `面试技巧` · `心理调节` · `压力管理` · `求职准备`
-
-**核心结论：** 面试焦虑是每个求职者都会面临的问题。本文提供科学的心理调节方法，帮助你在面试中保持最佳状态，展现真实的自己。
-
-**面试得分要点 / 章节提纲：**
-- 一、理解面试焦虑的本质
-- 二、面试前的心理准备
-- 三、面试当天的心理调节技巧
-- 四、面试中的应对策略
-
-👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/interview-psychology-stress-management?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
-
----
-
-## 13. 如何在面试中有效展示项目经验：让面试官记住你的故事
-
-**标签：** `面试技巧` · `项目经验` · `STAR法则` · `技术面试`
-
-**核心结论：** 项目经验是技术面试的核心，但很多候选人只是罗列技术栈。本文教你如何用讲故事的方式展示项目，让面试官对你的能力印象深刻。
-
-**面试得分要点 / 章节提纲：**
-- 一、项目展示的核心原则
-- 二、选择展示哪些项目
-- 三、项目展示的结构模板
-- 四、常见问题及应对
-
-👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/how-to-present-projects-in-interview?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
-
----
-
-## 14. 面试心态管理：从紧张焦虑到从容自信
-
-**标签：** `面试心态` · `心理调节` · `面试技巧` · `求职准备`
-
-**核心结论：** 面试紧张是正常现象，但过度焦虑会影响发挥。本文从心理学角度分析面试焦虑的根源，提供实用的心态调节技巧，帮助你在面试中展现最佳状态。
-
-**面试得分要点 / 章节提纲：**
-- 一、理解焦虑：它不是敌人
-- 二、面试前的心理准备
-- 三、面试中的即时调节
-- 四、面试后的心理调适
-
-👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/interview-mindset-management?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
-
----
-
-## 15. 2026年技术面试趋势分析：AI时代下的求职新规则
-
-**标签：** `面试趋势` · `2026求职` · `AI面试` · `技术面试`
-
-**核心结论：** 深度解析2026年技术面试的五大趋势变化，包括AI辅助面试的兴起、实战能力考核的回归、系统设计权重的提升等，帮助求职者把握最新动向，制定精准的面试准备策略。
-
-**面试得分要点 / 章节提纲：**
-- 趋势一：AI辅助编程成为新常态
-- 趋势二：系统设计权重持续上升
-- 趋势三：行为面试走向"证据化"
-- 趋势四：远程面试的"公平性"考量
-
-👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/2026-interview-trends-analysis?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
-
----
-
-## 16. Interview AiMate 为什么绝对隐身？技术原理解析
+## 9. 面试AI搭子 为什么绝对隐身？技术原理解析
 
 **标签：** `stealth` · `technology` · `undetectable`
 
-**核心结论：** 深入解析Interview AiMate的防检测技术架构。浏览器沙盒隔离、原生桌面应用、屏幕共享不可见、任务管理器隐藏——为什么面试平台无法检测到我们。
+**核心结论：** 深入解析面试AI搭子的防检测技术架构。浏览器沙盒隔离、原生桌面应用、屏幕共享不可见、任务管理器隐藏——为什么面试平台无法检测到我们。
 
 **面试得分要点 / 章节提纲：**
 - 浏览器沙盒：你的安全气泡
 - 面试平台能检测到什么（在气泡内）
 - 它们无法检测到什么（在气泡外）
-- Interview AiMate 有何不同：如何规避检测
+- 面试AI搭子 有何不同：如何规避检测
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/why-interview-aimate-undetectable?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
 ---
 
-## 17. Interview AiMate 功能全解析：从简历到Offer的完整工具链
+## 10. 面试AI搭子 功能全解析：从简历到Offer的完整工具链
 
 **标签：** `产品介绍` · `AI面试` · `简历编辑器` · `面试工具`
 
-**核心结论：** 深入解析Interview AiMate的完整功能矩阵：AI面试助手、简历编辑器、薪酬计算器、面试题库。一站式解决求职全流程问题。
+**核心结论：** 深入解析面试AI搭子的完整功能矩阵：AI面试助手、简历编辑器、薪酬计算器、面试题库。一站式解决求职全流程问题。
 
 **面试得分要点 / 章节提纲：**
 - 产品定位
@@ -308,7 +196,7 @@
 
 ---
 
-## 18. 知识库召回质量提升93%：我们如何让AI更懂你的简历
+## 11. 知识库召回质量提升93%：我们如何让AI更懂你的简历
 
 **标签：** `technical-deep-dive` · `product-updates`
 
@@ -324,7 +212,7 @@
 
 ---
 
-## 19. 实时面试辅助工作流：截图秒解 + 实时提示 + 自动复盘
+## 12. 实时面试辅助工作流：截图秒解 + 实时提示 + 自动复盘
 
 **标签：** `ai-insights` · `product-updates`
 
@@ -340,7 +228,7 @@
 
 ---
 
-## 20. Interview AiMate vs Interview Coder：专业对比指南
+## 13. 面试AI搭子 vs Interview Coder：专业对比指南
 
 **标签：** `ai-insights` · `interview-tips`
 
@@ -356,7 +244,7 @@
 
 ---
 
-## 21. 面试后 30 分钟复盘模板
+## 14. 面试后 30 分钟复盘模板
 
 **标签：** `interview-tips` · `product-updates`
 
@@ -372,11 +260,11 @@
 
 ---
 
-## 22. Interview AiMate vs Formation：专业选型指南
+## 15. 面试AI搭子 vs Formation：专业选型指南
 
 **标签：** `ai-insights` · `interview-tips`
 
-**核心结论：** 从实时面试执行与训练体系两种路径出发，比较 Interview AiMate 与 Formation 的适配场景。
+**核心结论：** 从实时面试执行与训练体系两种路径出发，比较 面试AI搭子 与 Formation 的适配场景。
 
 **面试得分要点 / 章节提纲：**
 - Quick take
@@ -388,11 +276,11 @@
 
 ---
 
-## 23. Interview AiMate vs AIApply：专业选型指南
+## 16. 面试AI搭子 vs AIApply：专业选型指南
 
 **标签：** `ai-insights` · `interview-tips`
 
-**核心结论：** 从真实面试执行、工作流完整度和复盘转化效率，比较 Interview AiMate 与 AIApply 的适配性。
+**核心结论：** 从真实面试执行、工作流完整度和复盘转化效率，比较 面试AI搭子 与 AIApply 的适配性。
 
 **面试得分要点 / 章节提纲：**
 - Quick take
@@ -404,7 +292,7 @@
 
 ---
 
-## 24. Interview AiMate vs UltraCode：专业对比指南
+## 17. 面试AI搭子 vs UltraCode：专业对比指南
 
 **标签：** `ai-insights` · `product-updates`
 
@@ -420,7 +308,7 @@
 
 ---
 
-## 25. Interview AiMate 周度增长内容闭环（SEO + GEO）
+## 18. 面试AI搭子 周度增长内容闭环（SEO + GEO）
 
 **标签：** `product-updates` · `ai-insights`
 
@@ -436,7 +324,7 @@
 
 ---
 
-## 26. Interview AiMate vs Final Round AI：专业对比指南
+## 19. 面试AI搭子 vs Final Round AI：专业对比指南
 
 **标签：** `ai-insights` · `product-updates`
 
@@ -452,7 +340,7 @@
 
 ---
 
-## 27. Interview AiMate vs LockedIn AI：专业对比指南
+## 20. 面试AI搭子 vs LockedIn AI：专业对比指南
 
 **标签：** `ai-insights` · `product-updates`
 
@@ -468,7 +356,7 @@
 
 ---
 
-## 28. Interview AiMate vs interviewing.io：专业对比指南
+## 21. 面试AI搭子 vs interviewing.io：专业对比指南
 
 **标签：** `ai-insights` · `interview-tips`
 
@@ -484,11 +372,11 @@
 
 ---
 
-## 29. Interview AI 博客上线
+## 22. Interview AI 博客上线
 
 **标签：** `product-updates`
 
-**核心结论：** Interview AiMate 博客正式上线：分享面试工作流、AI 辅助备考策略、产品更新与技术面、行为面、系统设计面的实战指南。
+**核心结论：** 面试AI搭子 博客正式上线：分享面试工作流、AI 辅助备考策略、产品更新与技术面、行为面、系统设计面的实战指南。
 
 **面试得分要点 / 章节提纲：**
 - 为什么要做这件事

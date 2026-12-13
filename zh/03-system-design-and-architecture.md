@@ -72,10 +72,10 @@
 
 **标签：** `security` · `interview-tips`
 
-**核心结论：** 这是一份 Zoom、Teams、Google Meet 远程面试风控清单，重点验证 Interview AiMate 在支持配置下是否保持共享画面不可见。
+**核心结论：** 这是一份 Zoom、Teams、Google Meet 远程面试风控清单，重点验证 面试AI搭子 在支持配置下是否保持共享画面不可见。
 
 **面试得分要点 / 章节提纲：**
-- 在支持的配置下，Interview AiMate 应该不会出现在共享屏幕和录制画面中。
+- 在支持的配置下，面试AI搭子 应该不会出现在共享屏幕和录制画面中。
 - 专业彩排要检查可见性、权限、音频、摄像头、恢复动作和手动兜底。
 - 面试辅助应当服务于清晰表达和流程稳定，而不是无视平台规则。
 - Zoom、Teams 和 Google Meet 表现不同，要按具体应用、账号、显示器和共享模式验证。
@@ -114,38 +114,38 @@
 
 **标签：** `security` · `interview-tips`
 
-**核心结论：** 在支持的配置下，Interview AiMate 设计为不会出现在屏幕共享和录制画面中；本文说明如何在 macOS 上验证这项能力、权限和兜底边界。
+**核心结论：** 在支持的配置下，面试AI搭子 设计为不会出现在屏幕共享和录制画面中；本文说明如何在 macOS 上验证这项能力、权限和兜底边界。
 
 **面试得分要点 / 章节提纲：**
 - 共享屏幕下隐藏不可见是产品能力，但必须按平台、共享范围和系统权限彩排验证。
 - macOS 权限、会议软件捕获逻辑、显示器布局和通知状态都会影响真实面试稳定性。
 - 专业使用意味着遵守面试规则、保护私人数据，并随时保留手动兜底。
-- Interview AiMate 在支持配置下提供屏幕共享不可见、录屏免疫和低干扰辅助工作流。
+- 面试AI搭子 在支持配置下提供屏幕共享不可见、录屏免疫和低干扰辅助工作流。
 
-<details><summary><b>高频追问：</b>共享屏幕下 Interview AiMate 真的不可见吗？</summary>
+<details><summary><b>高频追问：</b>共享屏幕下 面试AI搭子 真的不可见吗？</summary>
 
-在支持的配置下，Interview AiMate 设计为不会出现在屏幕共享和录制画面中；正式面试前仍要按平台、共享范围和系统权限实际验证。
+在支持的配置下，面试AI搭子 设计为不会出现在屏幕共享和录制画面中；正式面试前仍要按平台、共享范围和系统权限实际验证。
 </details>
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/macos-recording-immune-interview-assistant-guide?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
 
 ---
 
-## 7. 隐身技术深度解析：Interview AiMate 如何处理屏幕捕获
+## 7. 隐身技术深度解析：面试AI搭子 如何处理屏幕捕获
 
 **标签：** `security` · `ai-insights`
 
-**核心结论：** 技术探索Interview AiMate如何通过进程级隐藏、click-through机制和macOS原生API（CGEventTap、contentProtection）实现recording immunity。
+**核心结论：** 技术探索面试AI搭子如何通过进程级隐藏、click-through机制和macOS原生API（CGEventTap、contentProtection）实现recording immunity。
 
 **面试得分要点 / 章节提纲：**
 - 录屏检测通常依赖屏幕捕获API监控、进程列表扫描或窗口标题检测三种方式。
-- Interview AiMate 结合 recording immunity、进程级隐藏、click-through 和 dock hiding，在支持配置下降低共享与录制中的暴露。
+- 面试AI搭子 结合 recording immunity、进程级隐藏、click-through 和 dock hiding，在支持配置下降低共享与录制中的暴露。
 - macOS 原生 API 包括 SESSION 级别的 CGEventTap 和 contentProtection 标志，可支持屏幕捕获排除行为。
 - 远程共享表现取决于系统版本、会议软件、远程协议、共享方式，以及是否在目标平台完成彩排。
 
-<details><summary><b>高频追问：</b>面试官能通过录屏软件检测到Interview AiMate吗？</summary>
+<details><summary><b>高频追问：</b>面试官能通过录屏软件检测到面试AI搭子吗？</summary>
 
-在支持配置下，Interview AiMate 使用 contentProtection 标志，让窗口避开标准屏幕捕获 API。正式面试前仍应使用相同会议软件、共享方式、系统版本和显示器布局完成彩排。
+在支持配置下，面试AI搭子 使用 contentProtection 标志，让窗口避开标准屏幕捕获 API。正式面试前仍应使用相同会议软件、共享方式、系统版本和显示器布局完成彩排。
 </details>
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/stealth-technology-deep-dive?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
@@ -175,14 +175,14 @@
 
 ## 9. AI供应链攻击警示：你的面试数据安全吗？
 
-**标签：** `AI安全` · `供应链攻击` · `面试数据保护` · `Interview AiMate`
+**标签：** `AI安全` · `供应链攻击` · `面试数据保护` · `面试AI搭子`
 
-**核心结论：** LiteLLM供应链攻击事件揭示AI工具安全隐患。Interview AiMate本地处理架构，让你的面试数据真正安全。
+**核心结论：** LiteLLM供应链攻击事件揭示AI工具安全隐患。面试AI搭子本地处理架构，让你的面试数据真正安全。
 
 **面试得分要点 / 章节提纲：**
 - 供应链攻击：AI工具的阿喀琉斯之踵
 - 为什么云端处理是安全噩梦？
-- Interview AiMate：本地处理的安全革命
+- 面试AI搭子：本地处理的安全革命
 - 供应链攻击如何影响面试场景？
 
 👉 **[阅读完整深度拆解、实战案例与追问清单 →](https://interviewaimate.com/zh/blog/ai-supply-chain-attack-interview-security?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)**
@@ -326,7 +326,7 @@
 
 **标签：** `系统设计` · `面试准备` · `分布式系统` · `架构设计`
 
-**核心结论：** 系统设计面试完整准备指南，从基础概念到高级架构，涵盖分布式系统、数据库设计、缓存策略等核心主题，配合Interview AiMate实战技巧。
+**核心结论：** 系统设计面试完整准备指南，从基础概念到高级架构，涵盖分布式系统、数据库设计、缓存策略等核心主题，配合面试AI搭子实战技巧。
 
 **面试得分要点 / 章节提纲：**
 - 为什么系统设计面试如此重要？
@@ -475,7 +475,7 @@
 
 **标签：** `product-updates`
 
-**核心结论：** Interview AiMate 系统设计画布如何在面试中提供实时白板引导。覆盖服务边界、数据流、瓶颈检测与权衡建议，帮你结构化思考。
+**核心结论：** 面试AI搭子 系统设计画布如何在面试中提供实时白板引导。覆盖服务边界、数据流、瓶颈检测与权衡建议，帮你结构化思考。
 
 **面试得分要点 / 章节提纲：**
 - 这个能力解决了什么问题
