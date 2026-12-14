@@ -5,9 +5,9 @@
 [![MCP Tools](https://img.shields.io/badge/MCP_Server-20_Tools-10B981?style=flat-square)](https://github.com/interviewaimate/interview-aimate-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](./LICENSE)
 
-**English** | **[简体中文](./README.zh-CN.md)**
+**English** | **[简体中文](./README.zh-CN.md)** | **[日本語](./README.ja.md)** | **[한국어](./README.ko.md)**
 
-A curated, zero-fluff collection of **271 English + 271 Chinese (542 total) structured interview cheat sheets** for software engineers, AI/Agent builders, system architects, and global remote candidates—maintained by the **[Interview AiMate](https://interviewaimate.com/en?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)** engineering team.
+A curated, zero-fluff collection of **271 English + 271 Chinese + 5 Japanese + 5 Korean (552 total) structured interview cheat sheets** for software engineers, AI/Agent builders, system architects, and global remote candidates—maintained by the **[Interview AiMate](https://interviewaimate.com/en?utm_source=github&utm_medium=handbook&utm_campaign=gh_matrix)** engineering team.
 
 Each card distills the **core takeaway**, **3–4 high-signal checkpoints**, and **interviewer follow-up probes** so you can review in 60 seconds before jumping into the full deep-dive guide.
 
@@ -24,6 +24,7 @@ Each card distills the **core takeaway**, **3–4 high-signal checkpoints**, and
 | **[`Resume Tailoring & AI-Era Portfolio Proof`](./en/05-resume-and-portfolio.md)** | Quantifying engineering impact, JD alignment, take-home provenance, and proving authentic ownership. | [14 EN](./en/05-resume-and-portfolio.md) · [13 中文](./zh/05-resume-and-portfolio.md) |
 | **[`AI Hiring Compliance, Screen-Share & Live Workflows`](./en/06-compliance-and-interview-workflows.md)** | Candidate disclosure rights, global AI hiring regulations, dual-device setups, and pre-interview environment checks. | [28 EN](./en/06-compliance-and-interview-workflows.md) · [22 中文](./zh/06-compliance-and-interview-workflows.md) |
 | **[`2026 Career Strategy, Salaries & Offer Negotiation`](./en/07-career-strategy-and-offers.md)** | Market benchmarks, 35+ engineering career leverage, mock interview protocols, and multi-offer negotiation. | [99 EN](./en/07-career-strategy-and-offers.md) · [114 中文](./zh/07-career-strategy-and-offers.md) |
+| **[`🇯🇵 Japan / 🇰🇷 Korea Cornerstone Playbooks`](./ja/00-japan-cornerstone-playbooks.md)** | Foreign-tech English interviews, Zoom/Teams stealth screen-share, live coding verbalization, System Design, and STAR/PREP follow-ups. | [5 日本語](./ja/00-japan-cornerstone-playbooks.md) · [5 한국어](./ko/00-korea-cornerstone-playbooks.md) |
 
 ---
 
